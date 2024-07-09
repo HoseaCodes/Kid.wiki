@@ -56,5 +56,8 @@
 - **Problem:** Performance degradation during peak usage.
   - **Solution:** Conduct load testing to identify bottlenecks and scale Firebase resources or optimize database queries accordingly.
 
+- **Problem**: Prevent unnecessary re-renders.
+  - **Solution**: Memoization: In React, memoization allows a component to "remember" the value of the state and/or props it receives. Before re-rendering, it can check if the value has actually changed. If it hasn't, then it doesn't re-render. This technique can be achieved through hooks like useMemo and useCallback. 
+
 By following these strategies and solutions tailored to your React application with Firebase, you can significantly enhance its performance, user experience, and scalability.
 
