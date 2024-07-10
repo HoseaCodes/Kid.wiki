@@ -42,7 +42,7 @@ React Query (now part of TanStack Query) implements caching through a set of sop
    all subscribers.
 
 10. **Persistent queries**:
-   - React Query can be configured to persist the cache to localStorage or other storage mechanisms, allowing data to survive page reloads or 
+    - React Query can be configured to persist the cache to localStorage or other storage mechanisms, allowing data to survive page reloads or 
    app restarts.
 
 ### Example Implementation
