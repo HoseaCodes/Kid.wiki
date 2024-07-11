@@ -90,6 +90,8 @@ A React application using Firebase, AWS S3, and Cloudinary, and Mux Video Player
   - Verify AWS S3 bucket policies prevent unauthorized access.
   - Test for any potential vulnerabilities in video streaming URLs.
 
+[Read more here](https://github.com/HoseaCodes/Kid/wiki/Security-Testing)
+
 ### 6. **User Acceptance Testing (UAT)**
 
 **Objective**: Validate the application meets business requirements and user needs.
