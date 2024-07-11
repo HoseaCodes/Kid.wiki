@@ -73,6 +73,8 @@ A React application using Firebase, AWS S3, and Cloudinary, and Mux Video Player
   - Evaluate the upload time for large files to AWS S3.
   - Assess the buffering and playback quality of videos using Mux.
 
+[Read more here](https://github.com/HoseaCodes/Kid/wiki/Performance-Testing)
+
 ### 5. **Security Testing**
 
 **Objective**: Identify and mitigate security vulnerabilities.
