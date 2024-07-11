@@ -104,6 +104,9 @@ A React application using Firebase, AWS S3, and Cloudinary, and Mux Video Player
   - Ensure the user can complete key workflows (e.g., uploading a file, watching a video).
   - Collect feedback on the overall user experience and identify areas for improvement.
 
+
+[Read more here](https://github.com/HoseaCodes/Kid/wiki/UAT-Testing)
+
 ### Summary of the Testing Plan
 
 | Testing Type           | Tools                  | Scope                                                         |
