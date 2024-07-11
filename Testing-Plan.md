@@ -19,6 +19,8 @@ A React application using Firebase, AWS S3, and Cloudinary, and Mux Video Player
   - Check if Cloudinary transformation URL is generated correctly.
   - Test Mux player plays a video given a valid URL.
 
+[Read more here](https://github.com/HoseaCodes/Kid/wiki/Unit-&-Integration-Testing-Strategy)
+
 ### 2. **Integration Testing**
 
 **Objective**: Verify that different modules and services work together correctly.
@@ -33,6 +35,8 @@ A React application using Firebase, AWS S3, and Cloudinary, and Mux Video Player
   - Test a form submission saves data to Firestore and retrieves it correctly.
   - Verify that uploading an image to AWS S3 correctly updates the Cloudinary image URL.
   - Ensure the Mux player initializes and plays a video from a given URL.
+
+[Read more here](https://github.com/HoseaCodes/Kid/wiki/Unit-&-Integration-Testing-Strategy)
 
 ### 3. **End-to-End (E2E) Testing**
 
