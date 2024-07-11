@@ -54,6 +54,8 @@ A React application using Firebase, AWS S3, and Cloudinary, and Mux Video Player
   - Test the end-to-end process of uploading an image and viewing it on the application.
   - Validate video upload, processing, and playback using Mux Video Player.
 
+[Read more here](https://github.com/HoseaCodes/Kid/wiki/End-to-End-Testing-Strategy)
+
 ### 4. **Performance Testing**
 
 **Objective**: Ensure the application performs well under expected load conditions.
